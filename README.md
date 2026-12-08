@@ -7,24 +7,28 @@ rules.
 
 ## Run
 
-The game uses the engine by its path, so the `isomancy` and `sample`
-repositories must be next to each other:
-
-```text
-isomancy-project/
-├── isomancy/
-└── sample/
-```
-
-Then, in `sample`:
-
 ```bash
 cargo run
 ```
 
+Cargo downloads the engine release that [Cargo.toml](Cargo.toml) names by its
+tag.
+
 `isomancy doctor` checks the game and the tools it needs. How to install Rust
 and the `isomancy` command is explained in the engine's
 [README](https://github.com/isomancy-project/isomancy#setup).
+
+### Using a local engine
+
+To try engine changes that are not released yet, clone the engine next to this
+repository and add this to [Cargo.toml](Cargo.toml):
+
+```toml
+[patch."https://github.com/isomancy-project/isomancy"]
+isomancy = { path = "../isomancy" }
+```
+
+Do not commit it, or the changes it makes to `Cargo.lock`.
 
 ## Setup
 

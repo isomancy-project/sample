@@ -203,8 +203,10 @@ field | ====== carpet ========= | gate  | village
 
 - The game needs the engine features from the engine's milestones 7-11 (see
   [Milestones](#10-milestones)).
-- The `isomancy` and `sample` repositories must be next to each other, because
-  the game uses the engine by its path.
+- The game uses a released version of the engine, named by its tag in
+  [Cargo.toml](../Cargo.toml). A game milestone is complete only once the
+  engine features it needs are released. Until then, the game can use a local
+  copy of the engine (see the [README](../README.md#using-a-local-engine)).
 - Setup, tools and code rules come from the engine. See its
   [README](https://github.com/isomancy-project/isomancy#setup).
 
