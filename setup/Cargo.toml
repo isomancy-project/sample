@@ -1,0 +1,19 @@
+[package]
+name = "isomancy-setup"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.97.0"
+license = "MIT OR Apache-2.0"
+description = "Default project-wide definitions for the Isomancy engine."
+repository = "https://github.com/isomancy-project/setup"
+publish = false
+
+[dependencies]
+bytemuck = { version = "1.25.2", features = ["derive"] }
+# Must use the same URL and tag as the engine.
+isomancy-math = { git = "https://github.com/isomancy-project/math", tag = "v0.1.0" }
+
+# Thresholds live in clippy.toml.
+[lints.clippy]
+too_many_lines = "warn"
+excessive_nesting = "warn"

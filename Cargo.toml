@@ -1,0 +1,15 @@
+[package]
+name = "sample"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+members = ["setup"]
+
+[dependencies]
+isomancy = { path = "../isomancy" }
+
+# The engine is built with this game's copy of isomancy-setup in setup/, instead of
+# its own. Change the values there to set up the engine for this game.
+[patch."https://github.com/isomancy-project/setup"]
+isomancy-setup = { path = "setup" }
