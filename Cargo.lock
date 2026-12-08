@@ -636,6 +636,7 @@ dependencies = [
 [[package]]
 name = "isomancy"
 version = "0.1.0"
+source = "git+https://github.com/isomancy-project/isomancy?tag=v0.1.0#a2a3eb5367236e43caa8e61cfa32f116b3e2f151"
 dependencies = [
  "isomancy-app",
  "isomancy-core",
@@ -648,6 +649,7 @@ dependencies = [
 [[package]]
 name = "isomancy-app"
 version = "0.1.0"
+source = "git+https://github.com/isomancy-project/isomancy?tag=v0.1.0#a2a3eb5367236e43caa8e61cfa32f116b3e2f151"
 dependencies = [
  "isomancy-core",
  "isomancy-renderer",
@@ -658,6 +660,7 @@ dependencies = [
 [[package]]
 name = "isomancy-core"
 version = "0.1.0"
+source = "git+https://github.com/isomancy-project/isomancy?tag=v0.1.0#a2a3eb5367236e43caa8e61cfa32f116b3e2f151"
 
 [[package]]
 name = "isomancy-math"
@@ -672,6 +675,7 @@ dependencies = [
 [[package]]
 name = "isomancy-renderer"
 version = "0.1.0"
+source = "git+https://github.com/isomancy-project/isomancy?tag=v0.1.0#a2a3eb5367236e43caa8e61cfa32f116b3e2f151"
 dependencies = [
  "bytemuck",
  "isomancy-core",
@@ -693,6 +697,7 @@ dependencies = [
 [[package]]
 name = "isomancy-subsys"
 version = "0.1.0"
+source = "git+https://github.com/isomancy-project/isomancy?tag=v0.1.0#a2a3eb5367236e43caa8e61cfa32f116b3e2f151"
 dependencies = [
  "image",
  "winit",

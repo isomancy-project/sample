@@ -8,7 +8,9 @@ license = "MIT OR Apache-2.0"
 members = ["setup"]
 
 [dependencies]
-isomancy = { path = "../isomancy" }
+# When you change this tag, check that the isomancy-math tag in setup/Cargo.toml
+# still matches the one the engine uses.
+isomancy = { git = "https://github.com/isomancy-project/isomancy", tag = "v0.1.0" }
 
 # The engine is built with this game's copy of isomancy-setup in setup/, instead of
 # its own. Change the values there to set up the engine for this game.
